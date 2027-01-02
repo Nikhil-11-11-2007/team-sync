@@ -4,86 +4,40 @@ An Employee Management System designed to simplify employee management and strea
 
 ## About
 
-Team Sync is a project currently under development. The goal is to build a centralized platform for managing employees and organizational operations.
+Team Sync is a project currently under development. It aims to provide a centralized platform for managing employees, departments, and tasks.
 
 ## Tech Stack
 
-### Frontend
-
 - React.js
-- React Router
-- Redux Toolkit
+- React Router DOM
+- Redux Toolkit & Redux Thunk
 - Tailwind CSS
+- Axios
+- React Hook Form
+- Lucide React
 
-### Backend
+## Backend
 
-- Under development
+Currently using an existing REST API hosted on Render.
 
-## Frontend Architecture
+**API:** [https://team-sync-backend-n78w.onrender.com](https://team-sync-backend-n78w.onrender.com)
 
-The frontend follows a feature-based, four-layer architecture to maintain separation of concerns, modularity, and scalability.
-
-### Folder Structure
-
-```text
-frontend/
-└── src/
-    ├── app/
-    │   ├── routes/
-    │   │   └── AppRouter.jsx
-    │   └── store.jsx
-    │
-    ├── features/
-    │   ├── auth/
-    │   │   ├── apis/
-    │   │   ├── hooks/
-    │   │   ├── state/
-    │   │   │   └── auth/
-    │   │   │       ├── authAction.jsx
-    │   │   │       └── authSlice.jsx
-    │   │   └── ui/
-    │   │
-    │   ├── department/
-    │   └── employee/
-    │
-    └── ...
-```
-
-### Architecture Layers
-
-- **APIs:** Handles communication with backend services.
-- **Hooks:** Contains reusable custom React hooks.
-- **State:** Manages feature-specific state using Redux Toolkit.
-- **UI:** Contains feature-specific components and user interfaces.
+Custom backend development is planned for the future.
 
 ## Current Progress
 
-- [x] Initial frontend project setup
-- [x] React Router setup
-- [x] Redux Toolkit setup
-- [x] Tailwind CSS setup
-- [x] Four-layer feature-based architecture
-- [x] Redux store configuration
-- [x] Initial authentication slice
-- [ ] Authentication UI
-- [ ] Authentication API integration
-- [ ] Async state management using Redux Thunk
-
-## Project Structure
-
-```text
-team-sync/
-├── backend/
-├── frontend/
-└── README.md
-```
+- Implemented authentication functionality (Register, Login, and Get Me).
+- Integrated backend APIs using Axios and Redux Async Thunks.
+- Configured authentication state management using Redux Toolkit.
+- Implemented public and protected routes.
+- Created Login and Registration pages.
 
 ## Project Status
 
-🚧 Currently under active development.
-
-More features and documentation will be added as the project evolves.
+🚧 Currently under development.
 
 ## Author
 
-Nikhil Gupta
+**Nikhil Gupta**
+
+[GitHub](https://github.com/Nikhil-11-11-2007)
